@@ -1,0 +1,15 @@
+{
+  "name": "aedyxsma-ai",
+  "version": "1.0.0",
+  "description": "AEDYXSMΛ AI — chatbot premium dark/futuristic ditenagai Groq API, deploy di Netlify.",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
